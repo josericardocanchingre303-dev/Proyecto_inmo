@@ -1,0 +1,5 @@
+{
+  "name": "InmoPlatform",
+  "description": "Plataforma inmobiliaria profesional para compra, venta y alquiler de propiedades con Next.js y Supabase.",
+  "requestFramePermissions": ["geolocation"]
+}
